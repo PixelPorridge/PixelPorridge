@@ -4,6 +4,6 @@ I'm Torin, an IT technician and developer from Melbourne, Australia. ☕
 
 I'm a Computer Science graduate from **Monash University**.
 
-I like making things, but I especially enjoy developing games! :video_game:
+I like making things and solving problems, but especially enjoy developing games! :video_game:
 
 Check out my work on my [website](https://pixelporridge.com)!
