@@ -1,6 +1,6 @@
 ## Hello! :wave:
 
-I'm Torin, an IT technician and developer from Melbourne, Australia. ☕ 🇦🇺
+I'm Torin, an IT technician and developer from Melbourne, Australia. ☕
 
 I'm a Computer Science graduate from **Monash University**.
 
